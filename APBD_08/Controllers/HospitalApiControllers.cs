@@ -6,11 +6,11 @@ namespace APBD_08.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class PatientsController : ControllerBase
+    public class HospitalApiControllers  : ControllerBase
     {
         private readonly IPatientService _service;
 
-        public PatientsController(IPatientService service) => _service = service;
+        public HospitalApiControllers(IPatientService service) => _service = service;
 
         [HttpGet]
         public async Task<IActionResult> GetPatients([FromQuery] string? search)
